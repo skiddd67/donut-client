@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "donut_client",
+  "version": "1.0.0",
+  "name": "DONUT Client",
+  "description": "A configurable visual block-highlighting client mod.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.donut.client.DonutClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
